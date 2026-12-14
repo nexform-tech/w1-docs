@@ -192,8 +192,3 @@ and test command — and do not delete the Markdown lint while doing it.
 The same organisation publishes the LiteArm manipulator series (`litearm-*`)
 and the LiteGrip gripper (`litegrip-*`). See the
 [nexform-tech organisation](https://github.com/nexform-tech) for the full list.
-
-## License
-
-Copyright © 2026 NEXFORM ROBOTICS. Licensed under the
-[Apache License 2.0](LICENSE).
